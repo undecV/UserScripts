@@ -1,0 +1,67 @@
+/* ==UserStyle==
+@name           Hanime1 Desktop Theater Mode
+@namespace      github.com/openstyles/stylus
+@version        1.0.1
+@description    在桌面版擴展 Hanime1 播放器，並將播放清單移至影片資訊下方。
+@author         ChatGPT 6
+@homepageURL    https://github.com/undecV/UserScripts/tree/main/UserStyles/Hanime1Theater
+@supportURL     https://github.com/undecV/UserScripts/tree/main/UserStyles/Hanime1Theater
+@updateURL      https://github.com/undecV/UserScripts/raw/refs/heads/main/UserStyles/Hanime1Theater/Hanime1Theater.user.css
+@license        WTFPL
+==/UserStyle== */
+
+@-moz-document domain("hanime1.me") {
+  @media (min-width: 992px) {
+    /*
+     * 移除桌面右側欄。
+     */
+    .video-show-width > .single-show-list {
+      display: none !important;
+    }
+
+    /*
+     * 讓主欄填滿 .video-show-width。
+     */
+    #player-div-wrapper.single-show-player {
+      width: 100% !important;
+      max-width: 100% !important;
+      flex: 0 0 100% !important;
+
+      padding-right: 0 !important;
+    }
+
+    /*
+     * 播放器寬度不超過：
+     * 1. 主欄寬度
+     * 2. 可視高度對應的 16:9 寬度
+     */
+    #player-div-wrapper > .plyr {
+      width: min(
+        100%,
+        calc((100vh - 83px) * 16 / 9)
+      ) !important;
+
+      max-width: none !important;
+      max-height: calc(100vh - 83px) !important;
+
+      margin-inline: auto !important;
+      aspect-ratio: 16 / 9 !important;
+    }
+
+    /*
+     * 顯示 Tags 後面原本的行動版播放清單。
+     */
+    .video-tags-wrapper + .hidden-md.hidden-lg {
+      display: flex !important;
+    }
+    
+    /*
+     * 縮小播放清單項目。
+     * 原站的縮圖寬度是 50%，在滿寬布局下會過大。
+     */
+    .playlist-scroll-node .video-thumb-container {
+      flex: 0 0 clamp(180px, 20vw, 280px) !important;
+      max-width: clamp(180px, 20vw, 280px) !important;
+    }
+  }
+}

@@ -14,6 +14,7 @@ English | [正體中文](./README.zh-TW.md)
 ### UserStyles
 
 - Anime1.me Theater Mode：[Install 🎨 UserStyle][Anime1Theater.user.css]
+- Hanime1.me Theater Mode：[Install 🎨 UserStyle][Hanime1Theater.user.css]
 - Hide IEEE Xplore Sidebar：[Install 🎨 UserStyle][HideIEEEXploreSidebar.user.css]
 
 ## AutoHotKey
@@ -25,6 +26,7 @@ English | [正體中文](./README.zh-TW.md)
 [EInvoiceCSV]: ./UserScripts/EInvoiceCSV/
 [EInvoiceCSV.user.js]: https://raw.githubusercontent.com/undecV/UserScripts/main/UserScripts/EInvoiceCSV/EInvoiceCSV.user.js
 [Anime1Theater.user.css]: https://raw.githubusercontent.com/undecV/UserScripts/main/UserStyles/Anime1Theater/Anime1Theater.user.css
+[Hanime1Theater.user.css]: https://github.com/undecV/UserScripts/raw/refs/heads/main/UserStyles/Hanime1Theater/Hanime1Theater.user.css
 [HideIEEEXploreSidebar.user.css]: https://raw.githubusercontent.com/undecV/UserScripts/main/UserStyles/Miscellaneous/HideIEEEXploreSidebar.user.css
 
 ## Preliminaries

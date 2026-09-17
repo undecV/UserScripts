@@ -12,6 +12,7 @@
 ## UserStyles
 
 - Anime1.me 劇院模式：[安裝 🎨 UserStyle][Anime1Theater.user.css]
+- Hanime1.me 劇院模式：[安裝 🎨 UserStyle][Hanime1Theater.user.css]
 - 隱藏 IEEE Xplore 側邊欄：[安裝 🎨 UserStyle][HideIEEEXploreSidebar.user.css]
 
 ## AutoHotKey
@@ -23,6 +24,7 @@
 [EInvoiceCSV]: ./UserScripts/EInvoiceCSV/
 [EInvoiceCSV.user.js]: https://raw.githubusercontent.com/undecV/UserScripts/main/UserScripts/EInvoiceCSV/EInvoiceCSV.user.js
 [Anime1Theater.user.css]: https://raw.githubusercontent.com/undecV/UserScripts/main/UserStyles/Anime1Theater/Anime1Theater.user.css
+[Hanime1Theater.user.css]: https://github.com/undecV/UserScripts/raw/refs/heads/main/UserStyles/Hanime1Theater/Hanime1Theater.user.css
 [HideIEEEXploreSidebar.user.css]: https://raw.githubusercontent.com/undecV/UserScripts/main/UserStyles/Miscellaneous/HideIEEEXploreSidebar.user.css
 
 ## Preliminaries
